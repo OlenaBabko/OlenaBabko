@@ -1,8 +1,8 @@
 
 
 
-<p></p>
-<p>Structure and planning turn effort into results — in sport and in data.<p><br>
+
+### Structure and planning turn effort into results — in sport and in data.<br>
 
 Data Analyst focused on data analysis, dashboards, and real-world problems.
 
