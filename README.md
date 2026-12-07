@@ -4,10 +4,11 @@
 
 ### Structure and planning turn effort into results — in sport and in data.<br>
 
-Data Analyst focused on data analysis, dashboards, and real-world problems.
+Data Analyst a background in Economic Cybernetics and hands-on experience in data and product analytics.
 
-- Work with SQL & Python for data analysis  
-- Build dashboards and reports in Power BI / Tableau  
+- Work with SQL, Python and Excel for data analysis  
+- Build dashboards and reports in Power BI / Tableau
+- Have practical experience in funnel analysis, A/B testing, and KPI reporting
 - Enjoy structuring data, finding patterns, and turning data into clear insights
 <br>
 
@@ -16,7 +17,7 @@ and clear storytelling.
 
 </p><br/>
 
- Fun facts:
+#### Beyond data:
 - Candidate for Master of Sports (CMS) in two sports  
 - Silver medalist of the ARDF World Championship 2025 (team event)  
 - Member of the national teams in ARDF and Sport Orienteering(trail)  
@@ -24,7 +25,7 @@ and clear storytelling.
 
 
 
-### Connect with me:<br/>
+#### Connect with me:<br/>
 [![Linkedin Badge](https://img.shields.io/badge/-black?logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/olena-babko-03207540/)](https://www.linkedin.com/in/olena-babko-03207540/)
 [![Gmail Badge](https://img.shields.io/badge/-black?logo=Gmail&logoColor=white) ](mailto:elena.babko@gmail.com)
 [![Telegram Badge](https://img.shields.io/badge/-black?logo=Telegram&logoColor=white&link=https://t.me/OlenaBabko)
