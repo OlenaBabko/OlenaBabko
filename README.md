@@ -21,7 +21,9 @@ and clear storytelling.
 - Candidate for Master of Sports (CMS) in two sports  
 - Silver medalist of the ARDF World Championship 2025 (team event)  
 - Member of the national teams in ARDF and Sport Orienteering(trail)  
-- Mom of 3 <p><br>
+- Mom of 3 
+
+<p><br>🧭 I read maps, find patterns, and finish what I start. </p><br/>
 
 
 
