@@ -20,7 +20,7 @@ and clear storytelling.
 #### Beyond data:
 - Candidate for Master of Sports (CMS) in two sports  
 - Silver medalist of the ARDF World Championship 2025 (team event)  
-- Member of the national teams in ARDF and Sport Orienteering(trail)  
+- National team athlete in ARDF and Trail Orienteering  
 - Mom of 3 
 
 <p><br>🧭 I read maps, find patterns, and finish what I start. </p><br/>
